@@ -1,6 +1,6 @@
 import NoteDetailsPage from "../../../notes/[id]/page";
 
-import NoteModal from "./NoteModal.client";
+import NotePreview from "./NotePreview.client";
 
 interface NoteModalPageProps {
   params: Promise<{ id: string }>;
@@ -8,8 +8,8 @@ interface NoteModalPageProps {
 
 export default function NoteModalPage({ params }: NoteModalPageProps) {
   return (
-    <NoteModal>
+    <NotePreview>
       <NoteDetailsPage params={params} />
-    </NoteModal>
+    </NotePreview>
   );
 }

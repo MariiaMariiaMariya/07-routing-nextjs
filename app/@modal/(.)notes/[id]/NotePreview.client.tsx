@@ -8,7 +8,7 @@ const Modal = dynamic(() => import("@/components/Modal/Modal"), {
   ssr: false,
 });
 
-export default function NoteModal({ children }: { children: ReactNode }) {
+export default function NotePreview({ children }: { children: ReactNode }) {
   const router = useRouter();
 
   return (
