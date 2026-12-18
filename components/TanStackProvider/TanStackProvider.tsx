@@ -21,6 +21,6 @@ export default function TanStackProvider({ children }: TanStackProviderProps) {
   );
 
   return (
-    <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
+    <QueryClientProvider client={queryClient}>{children} </QueryClientProvider>
   );
 }
