@@ -7,10 +7,7 @@ interface FilterLayoutProps {
   sidebar: ReactNode;
 }
 
-export default function FilterLayout({
-  children,
-  sidebar,
-}: FilterLayoutProps) {
+export default function FilterLayout({ children, sidebar }: FilterLayoutProps) {
   return (
     <div className={css.layout}>
       <aside className={css.sidebar}>{sidebar}</aside>

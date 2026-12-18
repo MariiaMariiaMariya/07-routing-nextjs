@@ -14,13 +14,13 @@ const noteApi = axios.create({
   },
 });
 
-export async function fetchNotes({ page, search , tag}: FetchNotesParams) {
+export async function fetchNotes({ page, search, tag }: FetchNotesParams) {
   const { data } = await noteApi.get<FetchNotesResponse>("/notes", {
     params: {
       page,
       perPage: 12,
       search: search || undefined,
-      ...(tag === undefined ? {} : {tag})
+      ...(tag === undefined ? {} : { tag }),
     },
   });
 

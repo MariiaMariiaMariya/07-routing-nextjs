@@ -36,7 +36,6 @@ async function NoteDetailsContent({ params }: NoteDetailsPageProps) {
     notFound();
   }
 
-
   return (
     <HydrationBoundary state={dehydrate(queryClient)}>
       <NoteDetailsClient />

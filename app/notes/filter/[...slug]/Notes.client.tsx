@@ -25,7 +25,6 @@ interface NotesClientProps {
 }
 
 export default function NotesClient({ tag }: NotesClientProps) {
-
   const queryClient = useQueryClient();
   const [page, setPage] = useState(1);
   const [searchInput, setSearchInput] = useState("");
@@ -81,8 +80,6 @@ export default function NotesClient({ tag }: NotesClientProps) {
   const notes = notesQuery.data?.notes ?? [];
   const totalPages = notesQuery.data?.totalPages ?? 0;
 
-
-
   return (
     <main className={css.app}>
       <header className={css.toolbar}>
@@ -113,9 +110,7 @@ export default function NotesClient({ tag }: NotesClientProps) {
         </p>
       )}
 
-      {deleteMutation.isError && (
-        <p role="alert">Unable to delete the note.</p>
-      )}
+      {deleteMutation.isError && <p role="alert">Unable to delete the note.</p>}
 
       {notesQuery.isSuccess && notes.length === 0 && <p>No notes found.</p>}
 
